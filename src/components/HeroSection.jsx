@@ -4,7 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Star, Car, MapPin, Sparkles, ChevronDown, Check } from 'lucide-react';
 
-const HERO_VIDEO = "https://media.db.com/videos/public/user_6a5146625804ab34ca2db18e/23169b87f_hero_video.mp4";
+const HERO_VIDEO = "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/hero_video.mp4";
 
 export default function HeroSection() {
   return (
@@ -15,6 +15,7 @@ export default function HeroSection() {
         muted
         loop
         playsInline
+        preload="auto"
         className="absolute inset-0 w-full h-full object-cover"
       >
         <source src={HERO_VIDEO} type="video/mp4" />
