@@ -3,7 +3,7 @@ const db = globalThis.__B44_DB__ || { auth:{ isAuthenticated: async()=>false, me
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 
-const LOGO_URL = "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/801951397_logo-.jpg";
+const LOGO_URL = "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/logo-.jpg";
 
 const NAV_LINKS = [
 { label: 'Home', href: '#home' },

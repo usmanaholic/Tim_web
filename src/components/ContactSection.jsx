@@ -6,7 +6,8 @@ import { MapPin, Mail, Clock, Phone, Send } from 'lucide-react';
 
 import useScrollReveal from '@/hooks/useScrollReveal';
 
-const LOGO_URL = "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/801951397_logo-.jpg";
+const LOGO_URL = "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/logo-.jpg";
+const CONTACT_EMAIL = 'Tweathers92@icloud.com';
 
 export default function ContactSection() {
   const ref = useScrollReveal();
@@ -33,14 +34,14 @@ export default function ContactSection() {
 <p><strong>Message:</strong> ${form.message}</p>
       `;
       await db.integrations.Core.SendEmail({
-        to: 'tweathers92@icloud.com',
+        to: CONTACT_EMAIL,
         subject: `New Quote Request from ${form.name}`,
         body
       });
       setSent(true);
       setForm({ name: '', phone: '', email: '', vehicleType: '', preferredDate: '', package: '', message: '' });
     } catch {
-      alert('Something went wrong. Please email us directly at tweathers92@icloud.com');
+      alert(`Something went wrong. Please email us directly at ${CONTACT_EMAIL}`);
     } finally {
       setSending(false);
     }
@@ -82,7 +83,7 @@ export default function ContactSection() {
                   <Mail size={20} className="text-electric mt-0.5 flex-shrink-0" />
                   <div>
                     <p className="text-gray-900 font-semibold text-sm">Email</p>
-                    <a href="mailto:tweathers92@icloud.com" className="text-steel text-sm hover:text-electric transition-colors">tweathers92@icloud.com</a>
+                    <a href={`mailto:${CONTACT_EMAIL}`} className="text-steel text-sm hover:text-electric transition-colors">{CONTACT_EMAIL}</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">

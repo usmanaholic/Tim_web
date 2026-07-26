@@ -6,30 +6,11 @@ import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import useScrollReveal from '@/hooks/useScrollReveal';
 
 const GALLERY_ITEMS = [
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/ba19f0599_562459780_17849260170573818_4777811435254973115_n.jpg", cat: 'Exterior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/4975d0bec_562870274_17849260197573818_3048805987851299626_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/0adf1f467_563490682_17849260188573818_6553298468463487781_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/aff210bfd_562568369_17849260161573818_2609635847621457803_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/e845e2a01_563936737_17849260152573818_8575014029306138642_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/0fd630362_562799130_17849260143573818_3808787884266490072_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/05b64930d_562963018_17849260134573818_7191541091254501712_n.jpg", cat: 'Exterior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/50f44b60b_563381731_17849260110573818_8196531632969010022_n.jpg", cat: 'Exterior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/d6bfe93c5_563398899_17849260122573818_7169795891298892764_n.jpg", cat: 'Exterior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/73a64583a_563111626_17849260101573818_7954445310630517491_n.jpg", cat: 'Exterior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/080595215_563723120_17849260080573818_6291773580792472299_n.jpg", cat: 'Trucks' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/1f1921a33_553332790_17845904325573818_398056390985380179_n.jpg", cat: 'Trucks' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/020e58be9_553364603_17845904334573818_7676591929836887049_n.jpg", cat: 'Trucks' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/8d754fca8_552460767_17845904316573818_192343967824073319_n.jpg", cat: 'Trucks' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/d43ba8521_553261559_17845904301573818_4774695968611535085_n.jpg", cat: 'Exterior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/01f060a27_559570609_17847967566573818_7403668873645219280_n.jpg", cat: 'Cars' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/c559cec03_558018659_17847967539573818_3836243797078690471_n.jpg", cat: 'Cars' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/5dbc4b86a_558958983_17847967521573818_7416610595037356104_n.jpg", cat: 'Cars' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/617f33563_560444419_17847967557573818_4043456279983841002_n.jpg", cat: 'Cars' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/1bb68db0e_558153131_17847967512573818_805089029552521121_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/5bf9b203f_558904921_17847967491573818_3872721606525621507_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/56b34f33f_560557369_17847967479573818_474625382254790096_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/34918b657_558405760_17847967461573818_8439787643228383290_n.jpg", cat: 'Interior' },
-{ src: "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/7b677e9c3_558906173_17847967443573818_5067956321155898679_n.jpg", cat: 'Interior' }];
+{ src: "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/552460767_17845904316573818_192343967824073319_n.jpg", cat: 'Exterior' },
+{ src: "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/553261559_17845904301573818_4774695968611535085_n.jpg", cat: 'Interior' },
+{ src: "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/553332790_17845904325573818_398056390985380179_n.jpg", cat: 'Interior' },
+{ src: "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/563723120_17849260080573818_6291773580792472299_n.jpg", cat: 'Interior' },
+];
 
 const FILTERS = ['All', 'Exterior', 'Interior', 'Trucks', 'Cars'];
 

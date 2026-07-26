@@ -4,7 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import useScrollReveal from '@/hooks/useScrollReveal';
 
-const ABOUT_IMG = "https://media.db.com/images/public/user_6a5146625804ab34ca2db18e/80b163190_561831785_17849260179573818_7167930431932435998_n.jpg";
+const ABOUT_IMG = "https://k9avsy0cdt90rsfb.public.blob.vercel-storage.com/553332790_17845904325573818_398056390985380179_n.jpg";
 
 export default function AboutSection() {
   const ref = useScrollReveal();
